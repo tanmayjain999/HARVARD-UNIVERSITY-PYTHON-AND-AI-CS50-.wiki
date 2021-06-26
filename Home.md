@@ -197,10 +197,10 @@ I've taken some notes on key concepts and algorithms throughout the lectures for
 ### Projects
 - [Parser](https://github.com/tanmayjain999/HARVARD-UNIVERSITY-PYTHON-AND-AI-CS50-/tree/main/week6/parser)
 ### QUIZ ANSWERS 
--[Quiz0](https://github.com/tanmayjain999/HARVARD-UNIVERSITY-PYTHON-AND-AI-CS50-/blob/main/Quiz%200%20Submission.pdf)
--[Quiz1](https://github.com/tanmayjain999/HARVARD-UNIVERSITY-PYTHON-AND-AI-CS50-/blob/main/Quiz%201%20Submission.pdf)
--[Quiz2](https://github.com/tanmayjain999/HARVARD-UNIVERSITY-PYTHON-AND-AI-CS50-/blob/main/Quiz%202%20Submission.pdf)
--[Quiz3](https://github.com/tanmayjain999/HARVARD-UNIVERSITY-PYTHON-AND-AI-CS50-/blob/main/Quiz%203%20Submission.pdf)
--[Quiz4](https://github.com/tanmayjain999/HARVARD-UNIVERSITY-PYTHON-AND-AI-CS50-/blob/main/Quiz%204%20Submission.pdf)
--[Quiz5](https://github.com/tanmayjain999/HARVARD-UNIVERSITY-PYTHON-AND-AI-CS50-/blob/main/Quiz%205%20Submission.pdf)
--[Quiz6](https://github.com/tanmayjain999/HARVARD-UNIVERSITY-PYTHON-AND-AI-CS50-/blob/main/Quiz%206%20Submission.pdf)
+[Quiz0](https://github.com/tanmayjain999/HARVARD-UNIVERSITY-PYTHON-AND-AI-CS50-/blob/main/Quiz%200%20Submission.pdf)
+[Quiz1](https://github.com/tanmayjain999/HARVARD-UNIVERSITY-PYTHON-AND-AI-CS50-/blob/main/Quiz%201%20Submission.pdf)
+[Quiz2](https://github.com/tanmayjain999/HARVARD-UNIVERSITY-PYTHON-AND-AI-CS50-/blob/main/Quiz%202%20Submission.pdf)
+[Quiz3](https://github.com/tanmayjain999/HARVARD-UNIVERSITY-PYTHON-AND-AI-CS50-/blob/main/Quiz%203%20Submission.pdf)
+[Quiz4](https://github.com/tanmayjain999/HARVARD-UNIVERSITY-PYTHON-AND-AI-CS50-/blob/main/Quiz%204%20Submission.pdf)
+[Quiz5](https://github.com/tanmayjain999/HARVARD-UNIVERSITY-PYTHON-AND-AI-CS50-/blob/main/Quiz%205%20Submission.pdf)
+[Quiz6](https://github.com/tanmayjain999/HARVARD-UNIVERSITY-PYTHON-AND-AI-CS50-/blob/main/Quiz%206%20Submission.pdf)
